@@ -2,13 +2,12 @@
 #cr.weaviate.io/semitechnologies/weaviate:1.34.0
 #jeessy/ddns-go
 #zlmediakit/zlmediakit:master
-#openjdk:26-ea-17-oraclelinux8
-eclipse-temurin:25-jre-alpine
+#eclipse-temurin:25-jre-alpine
 #eclipse-temurin:17-jre-jammy
+eclipse-temurin:25-jdk-alpine
 #--platform=linux/arm64 openjdk:26-ea-17-jdk-oraclelinux8
 #openjdk:26-ea-21-jdk-oraclelinux9
 #gradle:8.14.0-jdk17
-#openjdk:17-jdk-alpine
 #qingm/cpukeep
 #mcr.microsoft.com/dotnet/aspnet:3.1
 #postgis/postgis:17-3.5-alpine
