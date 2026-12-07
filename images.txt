@@ -3,6 +3,7 @@
 #jeessy/ddns-go
 #zlmediakit/zlmediakit:master
 #openjdk:26-ea-17-oraclelinux8
+openjdk:25
 #--platform=linux/arm64 openjdk:26-ea-17-jdk-oraclelinux8
 #openjdk:26-ea-21-jdk-oraclelinux9
 #eclipse-temurin:17-jre-jammy
@@ -27,7 +28,7 @@
 #nginx:1.31.4-alpine
 #nginx:1.31.6-alpine
 #nginx:1.31.9-alpine
-nginx:1.31.10-alpine
+#nginx:1.31.10-alpine
 #--platform=linux/arm64 nginx:1.31.6-alpine
 #node:24-alpine
 #node:22.12.0
